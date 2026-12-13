@@ -137,3 +137,7 @@ Current version: 0.1.0
 ## License
 
 Demo project - use as needed for development and testing purposes.
+
+## Branch smoke test
+
+Small README-only change to verify the branch workflow.
